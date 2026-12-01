@@ -19,7 +19,7 @@ jobs:
       matrix:
         os: [ubuntu-latest, windows-latest, macos-latest]
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # tree-sitter and bundled SQLite need a C toolchain; ubuntu runners have
       # gcc, Windows has MSVC, macOS has clang. Ninja is not required.
@@ -58,6 +58,6 @@ jobs:
     name: workflow syntax
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Check workflows
         uses: raven-actions/actionlint@v2
